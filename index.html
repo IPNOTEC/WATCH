@@ -1,0 +1,1679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPNOTEC - STEP INTO THE FUTURE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Exo+2:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* BRIGHTER NEON Color Palette */
+            --section-1: #b366ff; /* Violet */
+            --section-2: #7a5cff; /* Indigo */
+            --section-3: #33bbff; /* Blue */
+            --section-4: #33ffee; /* Cyan */
+            --section-5: #33ffb8; /* Green */
+            --section-6: #ffff33; /* Yellow */
+            --section-7: #ff7733; /* Orange */
+            --section-8: #ff3333; /* Red */
+            --section-9: #ff33e0; /* Pink */
+            --section-10: #ffffff; /* White */
+            
+            /* Grey progression for buttons */
+            --grey-10: #0a0a0a;
+            --grey-20: #1a1a1a;
+            --grey-30: #2a2a2a;
+            --grey-40: #3a3a3a;
+            --grey-50: #4a4a4a;
+            --grey-60: #5a5a5a;
+            --grey-70: #6a6a6a;
+            --grey-80: #7a7a7a;
+            --grey-90: #8a8a8a;
+            --grey-100: #ffffff;
+            
+            /* UI Colors */
+            --bg-color: #000000;
+            --device-glass: rgba(15, 15, 25, 0.97);
+            --glass-border: rgba(120, 120, 255, 0.25);
+            --text-primary: #ffffff;
+            --text-secondary: #dddddd;
+            
+            /* Effects */
+            --glass-blur: blur(25px);
+            --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Exo 2', sans-serif;
+        }
+
+        body {
+            background: var(--bg-color);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow: hidden;
+            position: relative;
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(179, 102, 255, 0.07) 0%, transparent 20%),
+                radial-gradient(circle at 80% 70%, rgba(51, 255, 238, 0.07) 0%, transparent 20%);
+        }
+
+        /* Main Presentation Device */
+        .presentation-device {
+            width: 420px;
+            height: 800px;
+            background: var(--device-glass);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border-radius: 30px;
+            position: relative;
+            box-shadow: 
+                0 0 0 2px rgba(255, 255, 255, 0.15),
+                0 35px 70px rgba(0, 0, 0, 0.95),
+                inset 0 0 40px rgba(51, 255, 238, 0.15);
+            border: 2px solid var(--glass-border);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            z-index: 1;
+        }
+
+        /* Header with Compact Title */
+        .header-bar {
+            height: 65px;
+            background: rgba(10, 10, 15, 0.9);
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            position: relative;
+            z-index: 10;
+        }
+
+        .header-title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            width: 100%;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+
+        /* IPNOTEC TEXT - EMBEDDED FRAME STYLE */
+        .ipnotec-text {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 900;
+            font-size: 22px;
+            letter-spacing: 3px;
+            color: rgba(255, 255, 255, 0.9);
+            text-shadow: 
+                0 1px 0 rgba(0, 0, 0, 0.3),
+                0 -1px 0 rgba(255, 255, 255, 0.1),
+                inset 0 1px 2px rgba(0, 0, 0, 0.5);
+            background: linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0.95) 0%,
+                rgba(200, 200, 200, 0.8) 50%,
+                rgba(150, 150, 150, 0.7) 100%
+            );
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            padding: 0 12px;
+            border-radius: 4px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background-color: rgba(20, 20, 30, 0.3);
+            box-shadow: 
+                inset 0 1px 3px rgba(255, 255, 255, 0.1),
+                inset 0 -1px 3px rgba(0, 0, 0, 0.3),
+                0 1px 1px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Updated Future Text Container - Smaller */
+        .future-text-container {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-left: 8px;
+        }
+
+        .future-text {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 600;
+            font-size: 11px; /* Smaller font size */
+            letter-spacing: 1px;
+            background: linear-gradient(
+                90deg,
+                var(--section-1),
+                var(--section-4),
+                var(--section-7),
+                var(--section-1)
+            );
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 300% 100%;
+            animation: shimmer 3s infinite linear;
+            white-space: nowrap;
+        }
+
+        /* Updated Arrow Icon with animation like footer */
+        .arrow-icon {
+            position: relative;
+            width: 40px;
+            height: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .header-moving-arrows {
+            position: absolute;
+            display: flex;
+            gap: 5px;
+            right: -25px;
+            animation: moveArrowsRight 2s infinite linear;
+        }
+
+        .header-moving-arrows i {
+            color: var(--section-4);
+            font-size: 10px; /* Smaller arrow size */
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 300% 50%; }
+        }
+
+        @keyframes moveArrowsRight {
+            0% { transform: translateX(-15px); opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { transform: translateX(15px); opacity: 0; }
+        }
+
+        /* Navigation Squares - Moved below header and made smaller */
+        .navigation-squares {
+            position: absolute;
+            right: 20px;
+            top: 75px; /* Moved below header */
+            display: flex;
+            flex-direction: column;
+            gap: 4px; /* Smaller gap */
+            z-index: 100;
+        }
+
+        .nav-square {
+            width: 6px; /* Smaller */
+            height: 6px; /* Smaller */
+            background: rgba(255, 255, 255, 0.15);
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+        }
+
+        .nav-square.active {
+            transform: scale(1.3);
+            box-shadow: 0 0 8px currentColor, 0 0 15px currentColor; /* Smaller glow */
+        }
+
+        .nav-square::after {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: currentColor;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .nav-square.active::after {
+            opacity: 0.3;
+            animation: squareGlow 2s infinite alternate;
+        }
+
+        @keyframes squareGlow {
+            0% { opacity: 0.2; }
+            100% { opacity: 0.5; }
+        }
+
+        /* Section Indicator - Moved below header */
+        .section-indicator {
+            position: absolute;
+            left: 20px;
+            top: 75px; /* Moved below header */
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 10px; /* Smaller */
+            color: var(--text-secondary);
+            letter-spacing: 1px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 3px 6px; /* Smaller padding */
+            border-radius: 3px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Presentation Screen */
+        .presentation-screen {
+            flex: 1;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Sections Container */
+        .sections-container {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        /* Individual Section */
+        .presentation-section {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            opacity: 0;
+            transform: translateX(100%);
+            transition: var(--transition-smooth);
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            overflow-y: auto;
+        }
+
+        .presentation-section.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .section-number {
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 11px;
+            color: currentColor;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            color: currentColor;
+            text-shadow: 0 0 15px currentColor;
+            letter-spacing: 1px;
+        }
+
+        .section-content {
+            font-family: 'Exo 2', sans-serif;
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-primary);
+            margin-bottom: 25px;
+            opacity: 0.9;
+        }
+
+        /* Persona Cards - Single Column */
+        .persona-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .persona-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 12px 15px;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .persona-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateX(3px);
+        }
+
+        .persona-card.active {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: currentColor;
+        }
+
+        .persona-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .persona-age {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 13px;
+            color: currentColor;
+            flex: 1;
+        }
+
+        .persona-icon {
+            color: currentColor;
+            font-size: 14px;
+            min-width: 20px;
+        }
+
+        .persona-benefit {
+            font-size: 12px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, opacity 0.3s ease 0.1s;
+            margin-top: 8px;
+            padding-left: 32px;
+        }
+
+        .persona-card.active .persona-benefit {
+            max-height: 200px;
+            opacity: 1;
+        }
+
+        .expand-indicator {
+            position: absolute;
+            right: 15px;
+            top: 15px;
+            color: currentColor;
+            font-size: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .persona-card.active .expand-indicator {
+            transform: rotate(180deg);
+        }
+
+        /* Architecture Diagram */
+        .architecture-diagram {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 20px 0;
+            gap: 8px;
+        }
+
+        .layer {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 10px 15px;
+            width: 85%;
+            text-align: center;
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 11px;
+            transition: var(--transition-smooth);
+        }
+
+        .layer:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: scale(1.02);
+        }
+
+        /* Control Bar with Animated Arrows */
+        .control-bar {
+            height: 75px;
+            background: rgba(10, 10, 15, 0.9);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            position: relative;
+        }
+
+        .nav-button {
+            padding: 12px 24px;
+            background: var(--grey-20);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 12px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            letter-spacing: 1px;
+            min-width: 110px;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-button.prev {
+            color: var(--grey-60);
+            border-color: var(--grey-40);
+        }
+
+        .nav-button.next {
+            color: var(--grey-60);
+            border-color: var(--grey-40);
+        }
+
+        .nav-button:hover:not(:disabled) {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+        }
+
+        .nav-button:disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+        }
+
+        /* Hide buttons when not applicable */
+        .nav-button.hidden {
+            visibility: hidden;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        /* Animated Moving Arrows */
+        .arrow-track {
+            position: relative;
+            width: 40px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .moving-arrows {
+            position: absolute;
+            display: flex;
+            gap: 10px;
+            animation: moveArrows 2s infinite linear;
+        }
+
+        .nav-button.prev .moving-arrows {
+            left: -30px;
+            animation: moveArrowsLeft 2s infinite linear;
+        }
+
+        .nav-button.next .moving-arrows {
+            right: -30px;
+            animation: moveArrowsRight 2s infinite linear;
+        }
+
+        .moving-arrows i {
+            color: currentColor;
+            font-size: 12px;
+        }
+
+        @keyframes moveArrowsRight {
+            0% { transform: translateX(-20px); opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { transform: translateX(20px); opacity: 0; }
+        }
+
+        @keyframes moveArrowsLeft {
+            0% { transform: translateX(20px); opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { transform: translateX(-20px); opacity: 0; }
+        }
+
+        /* Button text */
+        .button-text {
+            position: relative;
+            z-index: 1;
+        }
+
+        .progress-bar {
+            flex: 1;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            margin: 0 25px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--section-1), var(--section-4), var(--section-7));
+            border-radius: 2px;
+            width: 10%;
+            transition: width 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .progress-fill::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            animation: progressShine 2s infinite;
+        }
+
+        @keyframes progressShine {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(200%); }
+        }
+
+        /* IPNOTEC Logo on first screen */
+        .ipnotec-logo-container {
+            position: absolute;
+            left: 20px;
+            bottom: 20px;
+            display: none;
+        }
+
+        .ipnotec-logo {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 900;
+            font-size: 16px;
+            letter-spacing: 2px;
+            color: rgba(255, 255, 255, 0.9);
+            text-shadow: 
+                0 1px 0 rgba(0, 0, 0, 0.3),
+                0 -1px 0 rgba(255, 255, 255, 0.1),
+                inset 0 1px 2px rgba(0, 0, 0, 0.5);
+            background: linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0.95) 0%,
+                rgba(200, 200, 200, 0.8) 50%,
+                rgba(150, 150, 150, 0.7) 100%
+            );
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            padding: 8px 15px;
+            border-radius: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background-color: rgba(20, 20, 30, 0.4);
+            box-shadow: 
+                inset 0 1px 3px rgba(255, 255, 255, 0.1),
+                inset 0 -1px 3px rgba(0, 0, 0, 0.3),
+                0 2px 3px rgba(0, 0, 0, 0.4);
+        }
+
+        /* BYB Button on last screen */
+        .byb-container {
+            position: absolute;
+            right: 20px;
+            bottom: 20px;
+            display: none;
+        }
+
+        .byb-button {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 1px;
+            color: rgba(255, 255, 255, 0.9);
+            background: linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0.95) 0%,
+                rgba(200, 200, 200, 0.8) 50%,
+                rgba(150, 150, 150, 0.7) 100%
+            );
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            padding: 8px 15px;
+            border-radius: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background-color: rgba(20, 20, 30, 0.4);
+            box-shadow: 
+                inset 0 1px 3px rgba(255, 255, 255, 0.1),
+                inset 0 -1px 3px rgba(0, 0, 0, 0.3),
+                0 2px 3px rgba(0, 0, 0, 0.4);
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .byb-button:hover {
+            transform: scale(1.05);
+            background-color: rgba(30, 30, 50, 0.5);
+        }
+
+        .founder-info {
+            position: absolute;
+            bottom: 60px;
+            right: 0;
+            background: rgba(10, 10, 15, 0.95);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 12px 15px;
+            font-family: 'Exo 2', sans-serif;
+            font-size: 12px;
+            color: var(--text-primary);
+            max-width: 200px;
+            text-align: center;
+            display: none;
+            z-index: 1000;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .founder-info.show {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Color-specific styles */
+        .section-1 { color: var(--section-1); }
+        .section-2 { color: var(--section-2); }
+        .section-3 { color: var(--section-3); }
+        .section-4 { color: var(--section-4); }
+        .section-5 { color: var(--section-5); }
+        .section-6 { color: var(--section-6); }
+        .section-7 { color: var(--section-7); }
+        .section-8 { color: var(--section-8); }
+        .section-9 { color: var(--section-9); }
+        .section-10 { color: var(--section-10); }
+
+        /* Navigation squares color */
+        .nav-square.square-1.active { background: var(--section-1); border-color: var(--section-1); }
+        .nav-square.square-2.active { background: var(--section-2); border-color: var(--section-2); }
+        .nav-square.square-3.active { background: var(--section-3); border-color: var(--section-3); }
+        .nav-square.square-4.active { background: var(--section-4); border-color: var(--section-4); }
+        .nav-square.square-5.active { background: var(--section-5); border-color: var(--section-5); }
+        .nav-square.square-6.active { background: var(--section-6); border-color: var(--section-6); }
+        .nav-square.square-7.active { background: var(--section-7); border-color: var(--section-7); }
+        .nav-square.square-8.active { background: var(--section-8); border-color: var(--section-8); }
+        .nav-square.square-9.active { background: var(--section-9); border-color: var(--section-9); }
+        .nav-square.square-10.active { background: var(--section-10); border-color: var(--section-10); }
+
+        /* Custom scrollbar */
+        .presentation-section::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        .presentation-section::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+
+        .presentation-section::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, currentColor, rgba(255, 255, 255, 0.5));
+            border-radius: 10px;
+        }
+
+        /* Responsive */
+        @media (max-width: 480px) {
+            .presentation-device {
+                width: 95vw;
+                height: 90vh;
+            }
+            
+            .section-title {
+                font-size: 22px;
+            }
+            
+            .section-content {
+                font-size: 14px;
+            }
+            
+            .ipnotec-text {
+                font-size: 19px;
+            }
+            
+            .future-text {
+                font-size: 10px;
+            }
+            
+            .nav-button {
+                padding: 10px 18px;
+                min-width: 95px;
+                font-size: 11px;
+            }
+            
+            .arrow-track {
+                width: 30px;
+            }
+            
+            .ipnotec-logo {
+                font-size: 14px;
+                padding: 6px 12px;
+            }
+            
+            .byb-button {
+                font-size: 12px;
+                padding: 6px 12px;
+            }
+        }
+
+        /* Animation for content entry */
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .section-content, .persona-container, .architecture-diagram {
+            animation: slideIn 0.8s ease-out 0.3s both;
+        }
+
+        /* Frame pulse animation */
+        @keyframes pulseGlow {
+            0% { 
+                box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.15), 
+                0 35px 70px rgba(0, 0, 0, 0.95), 
+                inset 0 0 40px rgba(51, 255, 238, 0.15); 
+            }
+            50% { 
+                box-shadow: 0 0 0 3px currentColor, 
+                0 35px 70px rgba(0, 0, 0, 0.95), 
+                inset 0 0 50px currentColor; 
+            }
+            100% { 
+                box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.15), 
+                0 35px 70px rgba(0, 0, 0, 0.95), 
+                inset 0 0 40px rgba(51, 255, 238, 0.15); 
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Main Presentation Device -->
+    <div class="presentation-device">
+        <!-- Header with Compact Title -->
+        <div class="header-bar">
+            <div class="header-title">
+                <div class="ipnotec-text">IPNOTEC</div>
+                <div class="future-text-container">
+                    <div class="future-text">STEP INTO THE FUTURE</div>
+                    <div class="arrow-icon">
+                        <div class="header-moving-arrows">
+                            <i class="fas fa-arrow-right"></i>
+                            <i class="fas fa-arrow-right"></i>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Squares -->
+        <div class="navigation-squares" id="navSquares">
+            <!-- Squares will be added by JavaScript -->
+        </div>
+
+        <!-- Section Indicator -->
+        <div class="section-indicator" id="sectionIndicator">01/10</div>
+
+        <!-- IPNOTEC Logo on first screen -->
+        <div class="ipnotec-logo-container" id="ipnotecLogo">
+            <div class="ipnotec-logo">1001</div>
+        </div>
+
+        <!-- BYB Button on last screen -->
+        <div class="byb-container" id="bybContainer">
+            <div class="byb-button" id="bybButton">BYB</div>
+            <div class="founder-info" id="founderInfo">
+                Bharath BholeY<br>
+                [ Founder/CEO ]
+            </div>
+        </div>
+
+        <!-- Presentation Screen -->
+        <div class="presentation-screen">
+            <div class="sections-container" id="sectionsContainer">
+                <!-- Sections will be added by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Control Bar with Animated Arrows -->
+        <div class="control-bar">
+            <button class="nav-button prev hidden" id="prevBtn" onclick="prevSection()">
+                <div class="arrow-track">
+                    <div class="moving-arrows">
+                        <i class="fas fa-arrow-left"></i>
+                        <i class="fas fa-arrow-left"></i>
+                        <i class="fas fa-arrow-left"></i>
+                    </div>
+                </div>
+                <span class="button-text" id="prevText">PREV</span>
+            </button>
+            
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            
+            <button class="nav-button next" id="nextBtn" onclick="nextSection()">
+                <span class="button-text" id="nextText">NEXT</span>
+                <div class="arrow-track">
+                    <div class="moving-arrows">
+                        <i class="fas fa-arrow-right"></i>
+                        <i class="fas fa-arrow-right"></i>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Presentation Data - 10 Sections with 7 personas each
+        const presentationSections = [
+            {
+                id: 1,
+                colorClass: 'section-1',
+                title: "THE PROBLEM TODAY",
+                content: "We're drowning in devices. Smartphones, keys, wallets, cards - too many things to carry, charge, and remember. Every device has its own security, its own charger, its own problems.",
+                personas: [
+                    {
+                        age: "10-year-old Child",
+                        icon: "fa-child",
+                        benefit: "Imagine carrying 10 different remotes just to watch TV, play games, and turn on lights. That's what adults do with phones, keys, and cards!"
+                    },
+                    {
+                        age: "30-year-old Professional",
+                        icon: "fa-briefcase",
+                        benefit: "Juggling phone, car keys, work ID, gym pass, travel cards, and wallet while managing property documents and travel plans across multiple platforms."
+                    },
+                    {
+                        age: "60-year-old Senior",
+                        icon: "fa-heartbeat",
+                        benefit: "Remembering medications, doctor appointments, emergency contacts, and managing multiple devices for health monitoring and home security."
+                    },
+                    {
+                        age: "College Student",
+                        icon: "fa-graduation-cap",
+                        benefit: "Carrying student ID, library card, payment cards, phone, keys - all separate items that can be lost or stolen during campus life."
+                    },
+                    {
+                        age: "Working Parent",
+                        icon: "fa-user-friends",
+                        benefit: "Managing family schedules, children's devices, home security, payments, and family travel plans while keeping everything organized and secure."
+                    },
+                    {
+                        age: "Traveler",
+                        icon: "fa-plane",
+                        benefit: "Managing boarding passes, hotel keys, rental car access, currency, travel insurance, and local SIM cards in multiple countries."
+                    },
+                    {
+                        age: "Property Owner",
+                        icon: "fa-home",
+                        benefit: "Juggling multiple property keys, access cards, maintenance schedules, utility payments, and security systems across different locations."
+                    }
+                ]
+            },
+            {
+                id: 2,
+                colorClass: 'section-2',
+                title: "OUR VISION",
+                content: "IPNOTEC creates a phoneless, keyless, paperless world. One wearable device replaces everything: your phone, keys, wallet, ID, and remote controls with BlackBerry QNX security.",
+                architecture: [
+                    "IPNOTEC WATCH",
+                    "← Secure by →",
+                    "BLACKBERRY QNX",
+                    "← Powers →",
+                    "YOUR DIGITAL LIFE"
+                ],
+                personas: [
+                    {
+                        age: "Tech Enthusiast",
+                        icon: "fa-rocket",
+                        benefit: "One device that projects holograms, makes calls, controls smart home, pays for everything - like science fiction come to life!"
+                    },
+                    {
+                        age: "Business Executive",
+                        icon: "fa-user-tie",
+                        benefit: "Single device for property access, business meetings, travel bookings, expense tracking, and secure communications."
+                    },
+                    {
+                        age: "Health Conscious Senior",
+                        icon: "fa-heart",
+                        benefit: "Wearable health monitor, emergency alert system, medication tracker, and communication device all in one secure package."
+                    },
+                    {
+                        age: "Digital Nomad",
+                        icon: "fa-globe",
+                        benefit: "Global access device that works anywhere - payments, translations, travel documents, and communication without a phone."
+                    },
+                    {
+                        age: "Safety Conscious",
+                        icon: "fa-shield-alt",
+                        benefit: "Emergency SOS, location sharing, medical alerts, and secure access to everything protected by military-grade security."
+                    },
+                    {
+                        age: "Eco-Conscious",
+                        icon: "fa-leaf",
+                        benefit: "Reduces electronic waste by eliminating multiple devices, chargers, and accessories while being energy efficient."
+                    },
+                    {
+                        age: "Minimalist",
+                        icon: "fa-stream",
+                        benefit: "Declutters life by replacing 10+ devices with one elegant wearable that handles everything seamlessly."
+                    }
+                ]
+            },
+            {
+                id: 3,
+                colorClass: 'section-3',
+                title: "WHY QNX SECURITY?",
+                content: "BlackBerry QNX is the world's most secure OS. It powers nuclear plants, medical devices, and car systems. We need that security for your entire digital life.",
+                personas: [
+                    {
+                        age: "Security Conscious",
+                        icon: "fa-shield-alt",
+                        benefit: "Bank-grade security protecting all your data - financial, medical, personal - from hackers and breaches."
+                    },
+                    {
+                        age: "Property Investor",
+                        icon: "fa-chart-line",
+                        benefit: "Military-grade protection for property transactions, rental management, and financial assets across multiple properties."
+                    },
+                    {
+                        age: "Medical Patient",
+                        icon: "fa-heartbeat",
+                        benefit: "HIPAA-compliant security for health records, prescriptions, and medical data - safe from any digital threats."
+                    },
+                    {
+                        age: "Business Owner",
+                        icon: "fa-building",
+                        benefit: "Enterprise-level security for client data, business communications, and financial transactions - trusted by governments worldwide."
+                    },
+                    {
+                        age: "Traveler",
+                        icon: "fa-passport",
+                        benefit: "Secure passport, visa, and travel document storage with encryption that meets international security standards."
+                    },
+                    {
+                        age: "Parent",
+                        icon: "fa-user-shield",
+                        benefit: "Family security protection keeping children's data safe and providing secure family communication channels."
+                    },
+                    {
+                        age: "High-Net-Worth Individual",
+                        icon: "fa-gem",
+                        benefit: "Wealth management security protecting assets, investments, and property access with multiple authentication layers."
+                    }
+                ]
+            },
+            {
+                id: 4,
+                colorClass: 'section-4',
+                title: "THE IPNOTEC WATCH",
+                content: "A beautiful wearable with neural holographic projection. Projects interfaces directly to your eyes. Military-grade security by BlackBerry QNX keeps everything safe.",
+                architecture: [
+                    "NEURAL INTERFACE",
+                    "← Projects →",
+                    "HOLOGRAPHIC UI",
+                    "← Secured by →",
+                    "QNX KERNEL"
+                ],
+                personas: [
+                    {
+                        age: "Tech Enthusiast",
+                        icon: "fa-vr-cardboard",
+                        benefit: "Projects movies, games, and interfaces as floating holograms - like Iron Man's technology but real and secure."
+                    },
+                    {
+                        age: "Architect/Designer",
+                        icon: "fa-drafting-compass",
+                        benefit: "View 3D building models, make real-time changes, and collaborate with teams using floating holographic displays."
+                    },
+                    {
+                        age: "Senior with Vision Issues",
+                        icon: "fa-eye",
+                        benefit: "Large, clear health data displays, medication reminders, and video calls with doctors projected for easy viewing."
+                    },
+                    {
+                        age: "Fitness Coach",
+                        icon: "fa-running",
+                        benefit: "Real-time workout data, form correction, and route maps displayed as floating holograms during exercise."
+                    },
+                    {
+                        age: "Student",
+                        icon: "fa-book-open",
+                        benefit: "Study materials, 3D models, and educational content projected for immersive learning without screens."
+                    },
+                    {
+                        age: "Gamer",
+                        icon: "fa-gamepad",
+                        benefit: "Immersive gaming experiences with holographic interfaces and augmented reality gameplay."
+                    },
+                    {
+                        age: "Content Creator",
+                        icon: "fa-video",
+                        benefit: "Edit videos, manage content, and control cameras using floating holographic interfaces."
+                    }
+                ]
+            },
+            {
+                id: 5,
+                colorClass: 'section-5',
+                title: "NO MORE PHYSICAL KEYS",
+                content: "Your IPNOTEC Watch becomes your universal key. It opens your house, starts your car, unlocks your bike, and secures your locker - all with QNX-grade security.",
+                personas: [
+                    {
+                        age: "Homeowner",
+                        icon: "fa-home",
+                        benefit: "Wave your watch at doors, gates, and garages - everything opens automatically without physical keys."
+                    },
+                    {
+                        age: "Landlord/Property Manager",
+                        icon: "fa-key",
+                        benefit: "Manage multiple properties, grant temporary access to tenants/maintenance, and track all entries digitally."
+                    },
+                    {
+                        age: "Car Owner",
+                        icon: "fa-car",
+                        benefit: "Start your car, adjust settings, and share digital keys with family - your car recognizes YOU, not just a key fob."
+                    },
+                    {
+                        age: "Office Worker",
+                        icon: "fa-building",
+                        benefit: "Access office buildings, meeting rooms, and secure areas with a wave of your watch - no badge needed."
+                    },
+                    {
+                        age: "Gym Member",
+                        icon: "fa-dumbbell",
+                        benefit: "Access gym facilities, lockers, and equipment with your watch - no membership cards or locker keys."
+                    },
+                    {
+                        age: "Hotel Guest",
+                        icon: "fa-hotel",
+                        benefit: "Check into hotels and access rooms instantly - your watch becomes your room key for the entire stay."
+                    },
+                    {
+                        age: "Storage User",
+                        icon: "fa-box",
+                        benefit: "Access storage units, warehouses, and secure facilities without carrying multiple keys or codes."
+                    }
+                ]
+            },
+            {
+                id: 6,
+                colorClass: 'section-6',
+                title: "DIGITAL WALLET",
+                content: "Payments, IDs, tickets, membership cards - all stored securely in your IPNOTEC Watch. QNX ensures no one can steal your digital wallet.",
+                personas: [
+                    {
+                        age: "Frequent Shopper",
+                        icon: "fa-shopping-bag",
+                        benefit: "Pay in stores, online, and internationally with a wave of your watch - no cards, cash, or phone needed."
+                    },
+                    {
+                        age: "International Traveler",
+                        icon: "fa-plane",
+                        benefit: "Store passport, visas, boarding passes, hotel bookings, and currency - all digital and secure for travel."
+                    },
+                    {
+                        age: "Student",
+                        icon: "fa-id-card",
+                        benefit: "Student ID, library card, cafeteria payment, and transit pass all on your watch - campus life simplified."
+                    },
+                    {
+                        age: "Business Professional",
+                        icon: "fa-briefcase",
+                        benefit: "Corporate cards, business IDs, expense tracking, and client entertainment - all managed securely."
+                    },
+                    {
+                        age: "Healthcare Patient",
+                        icon: "fa-file-medical",
+                        benefit: "Medical insurance, prescription cards, doctor's notes, and appointment details - all in one secure place."
+                    },
+                    {
+                        age: "Event Attendee",
+                        icon: "fa-ticket-alt",
+                        benefit: "Concert tickets, conference passes, movie tickets, and reservations - all accessible from your watch."
+                    },
+                    {
+                        age: "Driver",
+                        icon: "fa-id-badge",
+                        benefit: "Driver's license, insurance, registration, and toll payments - all digital and always available."
+                    }
+                ]
+            },
+            {
+                id: 7,
+                colorClass: 'section-7',
+                title: "CAR & TRAVEL REVOLUTION",
+                content: "Your IPNOTEC Watch recognizes you, adjusts seats, mirrors, temperature, and starts your car. Automatic check-ins, boarding, and hotel access for travel.",
+                architecture: [
+                    "BIOMETRIC RECOGNITION",
+                    "← Customizes →",
+                    "VEHICLE SETTINGS",
+                    "← Enables →",
+                    "SEAMLESS TRAVEL"
+                ],
+                personas: [
+                    {
+                        age: "Car Owner",
+                        icon: "fa-car",
+                        benefit: "Your car recognizes you, adjusts seats/mirrors/temperature, plays your music, and starts automatically as you approach."
+                    },
+                    {
+                        age: "Car Rental User",
+                        icon: "fa-car-side",
+                        benefit: "Rental cars adjust to your preferences automatically. No paperwork - just walk up and drive."
+                    },
+                    {
+                        age: "Family Road Tripper",
+                        icon: "fa-caravan",
+                        benefit: "Share car access with family members, track everyone's location, and manage travel expenses during trips."
+                    },
+                    {
+                        age: "Business Traveler",
+                        icon: "fa-plane-departure",
+                        benefit: "Hotels check you in as you approach. Airports process you faster with biometric recognition."
+                    },
+                    {
+                        age: "Adventure Traveler",
+                        icon: "fa-mountain",
+                        benefit: "Access rental equipment, guided tours, and emergency services - your watch becomes your travel companion."
+                    },
+                    {
+                        age: "Commuter",
+                        icon: "fa-train",
+                        benefit: "Seamless transit payments, route optimization, and real-time travel updates for daily commuting."
+                    },
+                    {
+                        age: "Ride Share User",
+                        icon: "fa-taxi",
+                        benefit: "Hail rides, make payments, and rate drivers - all integrated into your watch without apps."
+                    }
+                ]
+            },
+            {
+                id: 8,
+                colorClass: 'section-8',
+                title: "HEALTH & SAFETY GUARDIAN",
+                content: "24/7 health monitoring, emergency alerts, medication reminders, and automatic emergency services notification. Your watch becomes your health guardian.",
+                personas: [
+                    {
+                        age: "Senior Citizen",
+                        icon: "fa-user-md",
+                        benefit: "Continuous heart monitoring, fall detection, medication reminders, and automatic alerts to family/doctors."
+                    },
+                    {
+                        age: "Parent",
+                        icon: "fa-child",
+                        benefit: "Track children's location, receive alerts if they're in distress, and monitor their health metrics."
+                    },
+                    {
+                        age: "Athlete",
+                        icon: "fa-running",
+                        benefit: "Advanced biometric tracking, performance analytics, recovery monitoring, and injury prevention."
+                    },
+                    {
+                        age: "Chronic Condition Patient",
+                        icon: "fa-heartbeat",
+                        benefit: "Continuous monitoring of vital signs, symptom tracking, and instant connection to healthcare providers."
+                    },
+                    {
+                        age: "Outdoor Enthusiast",
+                        icon: "fa-hiking",
+                        benefit: "GPS tracking, weather alerts, emergency SOS, and location sharing during outdoor adventures."
+                    },
+                    {
+                        age: "Night Shift Worker",
+                        icon: "fa-moon",
+                        benefit: "Sleep pattern monitoring, stress level tracking, and health optimization for non-traditional schedules."
+                    },
+                    {
+                        age: "Caregiver",
+                        icon: "fa-hands-helping",
+                        benefit: "Monitor loved ones' health remotely, receive alerts, and coordinate care with healthcare professionals."
+                    }
+                ]
+            },
+            {
+                id: 9,
+                colorClass: 'section-9',
+                title: "SMART PROPERTY & HOME",
+                content: "Walk into any IPNOTEC-enabled space - your home, office, hotel room - and everything adjusts to you: lights, temperature, music, even your computer logs in.",
+                personas: [
+                    {
+                        age: "Homeowner",
+                        icon: "fa-home",
+                        benefit: "Walk into rooms and lights turn on, temperature adjusts, music plays, and everything customizes to your preferences."
+                    },
+                    {
+                        age: "Property Investor",
+                        icon: "fa-building",
+                        benefit: "Multiple properties adjust to your preferences. Vacation rentals feel like home instantly. Office spaces personalize for productivity."
+                    },
+                    {
+                        age: "Senior Living",
+                        icon: "fa-hand-holding-heart",
+                        benefit: "Home adjusts for safety: lights guide pathways at night, emergency systems activate automatically when needed."
+                    },
+                    {
+                        age: "Airbnb Host",
+                        icon: "fa-key",
+                        benefit: "Provide seamless check-in/out, personalize guest experiences, and maintain property security without physical keys."
+                    },
+                    {
+                        age: "Smart Home Enthusiast",
+                        icon: "fa-lightbulb",
+                        benefit: "Control all smart devices - lights, thermostat, security, appliances - from your watch with voice and gesture commands."
+                    },
+                    {
+                        age: "Office Worker",
+                        icon: "fa-laptop-house",
+                        benefit: "Your office computer logs in automatically, conference rooms book themselves, and your workspace adjusts as you enter."
+                    },
+                    {
+                        age: "Hotel Guest",
+                        icon: "fa-concierge-bell",
+                        benefit: "Hotel rooms recognize you, adjust to your preferences, and provide personalized services throughout your stay."
+                    }
+                ]
+            },
+            {
+                id: 10,
+                colorClass: 'section-10',
+                title: "THE FUTURE TOGETHER",
+                content: "IPNOTEC brings the vision and hardware. BlackBerry QNX brings world-class security. Together, we create the first truly secure, phoneless, keyless ecosystem.",
+                personas: [
+                    {
+                        age: "For Humanity",
+                        icon: "fa-users",
+                        benefit: "Technology that serves people, not the other way around. Devices work together seamlessly to make life better for everyone."
+                    },
+                    {
+                        age: "For Investors",
+                        icon: "fa-chart-line",
+                        benefit: "The next platform shift after smartphones. An ecosystem that will define the next decade of personal technology and security."
+                    },
+                    {
+                        age: "For Developers",
+                        icon: "fa-code",
+                        benefit: "Build the next generation of apps on the most secure platform with access to biometrics, holographs, and AI capabilities."
+                    },
+                    {
+                        age: "For Businesses",
+                        icon: "fa-handshake",
+                        benefit: "Join us in building infrastructure for smart cities, connected vehicles, and secure digital services across industries."
+                    },
+                    {
+                        age: "For Healthcare",
+                        icon: "fa-hospital",
+                        benefit: "Revolutionize patient care with secure health monitoring, telemedicine, and connected medical devices."
+                    },
+                    {
+                        age: "For Automotive",
+                        icon: "fa-car",
+                        benefit: "Transform transportation with secure vehicle access, personalized driving experiences, and connected car ecosystems."
+                    },
+                    {
+                        age: "For Real Estate",
+                        icon: "fa-city",
+                        benefit: "Create smart buildings with seamless access, energy optimization, and personalized living/working spaces."
+                    }
+                ]
+            }
+        ];
+
+        // App State
+        let currentSection = 0;
+        const totalSections = presentationSections.length;
+
+        // Initialize Presentation
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeNavigationSquares();
+            initializeSections();
+            updatePresentation();
+            
+            // Add keyboard navigation
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'ArrowRight' || e.key === ' ') {
+                    nextSection();
+                } else if (e.key === 'ArrowLeft') {
+                    prevSection();
+                } else if (e.key >= '1' && e.key <= '9') {
+                    goToSection(parseInt(e.key) - 1);
+                } else if (e.key === '0') {
+                    goToSection(9);
+                }
+            });
+            
+            // Add swipe support for mobile
+            let touchStartX = 0;
+            let touchEndX = 0;
+            
+            document.querySelector('.presentation-screen').addEventListener('touchstart', function(e) {
+                touchStartX = e.changedTouches[0].screenX;
+            });
+            
+            document.querySelector('.presentation-screen').addEventListener('touchend', function(e) {
+                touchEndX = e.changedTouches[0].screenX;
+                handleSwipe();
+            });
+            
+            function handleSwipe() {
+                const swipeThreshold = 50;
+                const diff = touchStartX - touchEndX;
+                
+                if (Math.abs(diff) > swipeThreshold) {
+                    if (diff > 0) {
+                        // Swipe left
+                        nextSection();
+                    } else {
+                        // Swipe right
+                        prevSection();
+                    }
+                }
+            }
+            
+            // Setup BYB button click handler
+            document.getElementById('bybButton').addEventListener('click', function(e) {
+                e.stopPropagation();
+                const founderInfo = document.getElementById('founderInfo');
+                founderInfo.classList.toggle('show');
+            });
+            
+            // Close founder info when clicking elsewhere
+            document.addEventListener('click', function() {
+                const founderInfo = document.getElementById('founderInfo');
+                if (founderInfo.classList.contains('show')) {
+                    founderInfo.classList.remove('show');
+                }
+            });
+        });
+
+        // Initialize Navigation Squares
+        function initializeNavigationSquares() {
+            const navSquares = document.getElementById('navSquares');
+            
+            presentationSections.forEach((section, index) => {
+                const square = document.createElement('div');
+                square.className = `nav-square square-${section.id}`;
+                square.dataset.section = index;
+                square.addEventListener('click', function() {
+                    goToSection(index);
+                });
+                navSquares.appendChild(square);
+            });
+        }
+
+        // Initialize Sections
+        function initializeSections() {
+            const sectionsContainer = document.getElementById('sectionsContainer');
+            
+            presentationSections.forEach((section, index) => {
+                const sectionElement = document.createElement('div');
+                sectionElement.className = `presentation-section ${section.colorClass}`;
+                sectionElement.id = `section-${section.id}`;
+                
+                let architectureHTML = '';
+                if (section.architecture) {
+                    architectureHTML = `
+                        <div class="architecture-diagram">
+                            ${section.architecture.map(layer => `<div class="layer">${layer}</div>`).join('')}
+                        </div>
+                    `;
+                }
+                
+                let personasHTML = '';
+                if (section.personas) {
+                    personasHTML = `
+                        <div class="persona-container">
+                            ${section.personas.map((persona, idx) => `
+                                <div class="persona-card" onclick="togglePersonaCard(${index}, ${idx})">
+                                    <div class="persona-header">
+                                        <i class="fas ${persona.icon} persona-icon"></i>
+                                        <div class="persona-age">${persona.age}</div>
+                                    </div>
+                                    <div class="persona-benefit">${persona.benefit}</div>
+                                    <div class="expand-indicator">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    `;
+                }
+                
+                sectionElement.innerHTML = `
+                    <div class="section-number">SECTION ${String(section.id).padStart(2, '0')}</div>
+                    <div class="section-title">${section.title}</div>
+                    <div class="section-content">${section.content}</div>
+                    ${architectureHTML}
+                    ${personasHTML}
+                `;
+                
+                sectionsContainer.appendChild(sectionElement);
+            });
+        }
+
+        // Toggle Persona Card
+        function togglePersonaCard(sectionIndex, personaIndex) {
+            const sectionElement = document.getElementById(`section-${sectionIndex + 1}`);
+            const personaCards = sectionElement.querySelectorAll('.persona-card');
+            const clickedCard = personaCards[personaIndex];
+            
+            // Close all other cards in this section
+            personaCards.forEach((card, idx) => {
+                if (idx !== personaIndex) {
+                    card.classList.remove('active');
+                }
+            });
+            
+            // Toggle clicked card
+            clickedCard.classList.toggle('active');
+        }
+
+        // Update Presentation
+        function updatePresentation() {
+            // Update sections
+            document.querySelectorAll('.presentation-section').forEach((section, index) => {
+                if (index === currentSection) {
+                    section.classList.add('active');
+                } else {
+                    section.classList.remove('active');
+                }
+            });
+            
+            // Update navigation squares
+            document.querySelectorAll('.nav-square').forEach((square, index) => {
+                if (index === currentSection) {
+                    square.classList.add('active');
+                } else {
+                    square.classList.remove('active');
+                }
+            });
+            
+            // Update section indicator
+            document.getElementById('sectionIndicator').textContent = 
+                `${String(currentSection + 1).padStart(2, '0')}/10`;
+            
+            // Update progress bar
+            const progressPercentage = ((currentSection + 1) / totalSections) * 100;
+            document.getElementById('progressFill').style.width = `${progressPercentage}%`;
+            
+            // Update button visibility based on current section
+            updateButtonVisibility();
+            
+            // Update button colors based on section progression
+            updateButtonColors();
+            
+            // Update button text colors
+            updateButtonTextColors();
+            
+            // Show/hide IPNOTEC logo on first screen
+            const ipnotecLogo = document.getElementById('ipnotecLogo');
+            if (currentSection === 0) {
+                ipnotecLogo.style.display = 'block';
+            } else {
+                ipnotecLogo.style.display = 'none';
+            }
+            
+            // Show/hide BYB button on last screen
+            const bybContainer = document.getElementById('bybContainer');
+            if (currentSection === totalSections - 1) {
+                bybContainer.style.display = 'block';
+            } else {
+                bybContainer.style.display = 'none';
+                // Also hide founder info if visible
+                document.getElementById('founderInfo').classList.remove('show');
+            }
+            
+            // Close all persona cards in current section
+            const currentSectionElement = document.getElementById(`section-${currentSection + 1}`);
+            if (currentSectionElement) {
+                const personaCards = currentSectionElement.querySelectorAll('.persona-card');
+                personaCards.forEach(card => card.classList.remove('active'));
+            }
+            
+            // Trigger frame glow
+            triggerFrameGlow(presentationSections[currentSection].colorClass);
+        }
+
+        // Update button visibility
+        function updateButtonVisibility() {
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            
+            // Show/hide PREV button on first page
+            if (currentSection === 0) {
+                prevBtn.classList.add('hidden');
+            } else {
+                prevBtn.classList.remove('hidden');
+            }
+            
+            // Show/hide NEXT button on last page
+            if (currentSection === totalSections - 1) {
+                nextBtn.classList.add('hidden');
+            } else {
+                nextBtn.classList.remove('hidden');
+            }
+        }
+
+        // Update button background colors (grey progression)
+        function updateButtonColors() {
+            const greyLevel = Math.min(20 + (currentSection * 8), 100);
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            
+            // Set background based on progression
+            const bgColor = `var(--grey-${greyLevel})`;
+            prevBtn.style.background = bgColor;
+            nextBtn.style.background = bgColor;
+            
+            // Set border color based on progression
+            const borderColor = `var(--grey-${Math.min(greyLevel + 20, 100)})`;
+            prevBtn.style.borderColor = borderColor;
+            nextBtn.style.borderColor = borderColor;
+        }
+
+        // Update button text colors (next/prev section colors)
+        function updateButtonTextColors() {
+            const prevText = document.getElementById('prevText');
+            const nextText = document.getElementById('nextText');
+            
+            // Previous section color
+            if (currentSection > 0) {
+                const prevColor = getComputedStyle(document.documentElement)
+                    .getPropertyValue(`--section-${presentationSections[currentSection - 1].id}`);
+                prevText.style.color = prevColor.trim();
+            } else {
+                prevText.style.color = 'var(--grey-60)';
+            }
+            
+            // Next section color
+            if (currentSection < totalSections - 1) {
+                const nextColor = getComputedStyle(document.documentElement)
+                    .getPropertyValue(`--section-${presentationSections[currentSection + 1].id}`);
+                nextText.style.color = nextColor.trim();
+            } else {
+                nextText.style.color = 'var(--grey-60)';
+            }
+        }
+
+        // Navigation Functions
+        function nextSection() {
+            if (currentSection < totalSections - 1) {
+                currentSection++;
+                updatePresentation();
+            }
+        }
+
+        function prevSection() {
+            if (currentSection > 0) {
+                currentSection--;
+                updatePresentation();
+            }
+        }
+
+        function goToSection(index) {
+            if (index >= 0 && index < totalSections) {
+                currentSection = index;
+                updatePresentation();
+            }
+        }
+
+        // Frame Glow Effect
+        function triggerFrameGlow(colorClass) {
+            const colors = {
+                'section-1': '#b366ff',
+                'section-2': '#7a5cff',
+                'section-3': '#33bbff',
+                'section-4': '#33ffee',
+                'section-5': '#33ffb8',
+                'section-6': '#ffff33',
+                'section-7': '#ff7733',
+                'section-8': '#ff3333',
+                'section-9': '#ff33e0',
+                'section-10': '#ffffff'
+            };
+            
+            const colorHex = colors[colorClass] || '#33ffee';
+            const deviceFrame = document.querySelector('.presentation-device');
+            
+            // Apply glow effect
+            deviceFrame.style.boxShadow = 
+                `0 0 0 2px ${colorHex}50,
+                 0 35px 70px rgba(0, 0, 0, 0.95),
+                 inset 0 0 40px ${colorHex}30`;
+            deviceFrame.style.borderColor = `${colorHex}70`;
+            
+            // Add a subtle pulse animation
+            deviceFrame.style.animation = 'none';
+            setTimeout(() => {
+                deviceFrame.style.animation = 'pulseGlow 0.6s ease-out';
+            }, 10);
+        }
+    </script>
+</body>
+</html>
